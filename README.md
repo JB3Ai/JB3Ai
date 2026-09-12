@@ -1,6 +1,6 @@
 <div align="center">
 
-# Jonathan Blackburn | JB³
+# Jono Blackburn | JB³
 
 ### Founder · Systems Architect · Enterprise Automation & AI Leader
 
