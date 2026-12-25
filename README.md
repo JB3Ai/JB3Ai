@@ -38,7 +38,7 @@ I do not believe that adding an AI model automatically makes a business intellig
 
 ## Repository Portfolio
 
-**57 repositories** in the JB3Ai account as of December 2026: **43 public** and **14 private**. Projects range from experimental prototypes to active platforms; a repository's presence does not imply production readiness.
+The **JB³ portfolio** spans public and private repositories, from experimental prototypes to active platforms. Repository counts change as projects evolve; inclusion does not imply production readiness.
 
 Browse the [public repository catalogue](https://github.com/JB3Ai?tab=repositories), or start with these project families:
 
