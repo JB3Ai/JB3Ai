@@ -36,11 +36,24 @@ I do not believe that adding an AI model automatically makes a business intellig
 - **Responsible automation** that preserves human review where judgement matters
 - **Founder-led consulting** across systems architecture, AI strategy and operational redesign
 
+## Repository Portfolio
+
+The **JB³ portfolio** spans public and private repositories, from experimental prototypes to active platforms. Repository counts change as projects evolve; inclusion does not imply production readiness.
+
+Browse the [public repository catalogue](https://github.com/JB3Ai?tab=repositories), or start with these project families:
+
+- **GameHub / Minecraft:** [JB3 GameHub Minecraft](https://github.com/JB3Ai/JB3_GameHub_Minecraft) and [GameHub MineCraft](https://github.com/JB3Ai/GameHub_MineCraft)
+- **OS³ and automation:** [OS³ Dashboard](https://github.com/JB3Ai/JB3-OS3_DASH) and [JB3 Command Centre](https://github.com/JB3Ai/JB3-Command-Centre)
+- **Education and language:** [IsikoloAi](https://github.com/JB3Ai/JB3_ISIKOLOAi_V2) and [VoiceGrid](https://github.com/JB3Ai/OS3_VoiceGrid_Main)
+- **Investigation and intelligence:** [WhatsApp Intelligence Dashboard](https://github.com/JB3Ai/WhatsApp-Intelligence-Dashboard) and [OSINT tools](https://github.com/JB3Ai/jb3_OSINT_MASTER_intel_tools)
+
+Private repositories are not listed here. Individual projects may have their own documentation, licensing and contribution requirements.
+
 ## Selected Builds
 
 | Project | Purpose | Stage |
 | :--- | :--- | :---: |
-| [**OS³ Dashboard**](https://github.com/JB3Ai/jb3ai-OS3_DASH) | A modular operating environment connecting notes, workflows, communications, calendars and AI-enabled tools | Active development |
+| [**OS³ Dashboard**](https://github.com/JB3Ai/JB3-OS3_DASH) | A modular operating environment connecting notes, workflows, communications, calendars and AI-enabled tools | Active development |
 | [**IsikoloAi**](https://github.com/JB3Ai/JB3_ISIKOLOAi_V2) | An education platform focused on South African curriculum access, local speech, multilingual learning and offline-first delivery | Prototype |
 | [**VoiceGrid Ai**](https://github.com/JB3Ai/OS3_VoiceGrid_Main) | A multilingual voice and telephony architecture for accessible mobile communication workflows | Active development |
 | [**JB³ InvestigatorAi**](https://github.com/JB3Ai/WhatsApp-Intelligence-Dashboard) | A structured workspace for transforming exported conversations, voice notes and media into searchable timelines for human review | Prototype |
