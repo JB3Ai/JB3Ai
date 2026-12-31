@@ -45,7 +45,7 @@ Browse the [public repository catalogue](https://github.com/JB3Ai?tab=repositori
 - **GameHub / Minecraft:** [JB3 GameHub Minecraft](https://github.com/JB3Ai/JB3_GameHub_Minecraft) and [GameHub MineCraft](https://github.com/JB3Ai/GameHub_MineCraft)
 - **OS³ and automation:** [OS³ Dashboard](https://github.com/JB3Ai/JB3-OS3_DASH) and [JB3 Command Centre](https://github.com/JB3Ai/JB3-Command-Centre)
 - **Education and language:** [IsikoloAi](https://github.com/JB3Ai/JB3_ISIKOLOAi_V2) and [VoiceGrid](https://github.com/JB3Ai/OS3_VoiceGrid_Main)
-- **Investigation and intelligence:** [WhatsApp Intelligence Dashboard](https://github.com/JB3Ai/WhatsApp-Intelligence-Dashboard) and [OSINT tools](https://github.com/JB3Ai/jb3_OSINT_MASTER_intel_tools)
+- **Investigation and intelligence:** [WhatsApp Intelligence Dashboard](https://github.com/JB3Ai/WhatsApp-Intelligence-Dashboard), an experimental workspace for organising and reviewing communication records.
 
 Private repositories are not listed here. Individual projects may have their own documentation, licensing and contribution requirements.
 
